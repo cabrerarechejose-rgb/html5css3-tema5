@@ -1,0 +1,275 @@
+@font-face {
+  font-family: "Acknowledgement";
+  src: url("../fonts/Acknowledgement-webfont.woff") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  margin: 20px;
+  text-align: center;
+  min-height: 100vh;
+  background: linear-gradient(
+    rgb(277,76, 38) 0%,
+    rgba(240,101, 41, 0) 90%
+    );
+}
+
+/* page */
+
+#page {
+  width: 960px;
+  margin-top: 0%;
+  margin-bottom: 0%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#page > nav {
+  position: relative;
+  z-index: 1000;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+#page > nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+#page > nav li {
+  position: relative;
+  display: inline-block;
+}
+
+#page > nav a {
+  display: block;
+  padding: 2px 7px;
+  color: white;
+  text-decoration: none;
+}
+
+#page > nav li ul {
+  display: none;
+  position: absolute;
+
+  top: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+
+  min-width: 180px;
+
+  border-radius: 8px;
+  overflow: hidden;
+
+  z-index: 1000;
+}
+
+#page > nav li:hover ul {
+  display: block;
+}
+
+#page > nav li#videos:hover:after {
+  content: "";
+  position: absolute;
+
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+
+  width: 0;
+  height: 0;
+
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-bottom: 8px solid #E34C26;
+
+  z-index: 1001;
+}
+
+#page > nav li ul li {
+  display: block;
+  margin: 0;
+  padding: 0;
+  line-height: 1;
+
+  background-color: #E34C26;
+}
+
+#page > nav li ul li:nth-child(odd) {
+  background-color: #F06529;
+}
+
+#page > nav li ul li:hover {
+  background-color: #FF7E42;
+}
+
+#page > nav li ul li a {
+  display: block;
+  padding: 12px 16px;
+  color: white;
+}
+
+/** animacion */
+@keyframes giroLogo {
+  0% {
+    transform: rotateY(0deg);
+  }
+
+  40% {
+    transform: rotateY(180deg);
+  }
+
+  80% {
+    transform: rotateY(360deg);
+  }
+
+  100% {
+    transform: rotateY(360deg);
+  }
+}
+
+h2 {
+  padding: 10px;
+  font-size: 1.2em;
+}
+
+header {
+  display: flex;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 1.1em;
+  border-bottom: 6px black solid;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  background: linear-gradient(
+    to bottom,
+    #0170B9,
+    #27AADE
+  );
+}
+
+header img {
+  margin-right: 200px;
+  display: inline-block;
+  transform-origin: center;
+  animation: giroLogo 3s ease-in-out infinite;
+  height: 80px;
+  width: auto;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+/* nav */
+
+nav {
+  text-align: center;
+  padding: 20px 0;
+  background: linear-gradient(
+    to bottom,
+    rgb(213,186, 50),
+    rgb(255,218, 62)
+  );
+  font-family: "Acknowledgement", sans-serif;
+}
+
+nav a {
+  color: #FFFFFF;
+  font-family: "Acknowledgement", sans-serif;
+  text-decoration: none;
+  transition: text-shadow 0.5s ease;
+}
+
+nav ul {
+  margin: 0;
+  padding: 0;
+}
+
+nav a:hover {
+  text-shadow: 2px 2px #FF0000;
+}
+
+nav ul li {
+  padding-top: 80px;
+  margin: 0 76px 20px 76px;
+  list-style: none;
+  display: inline-block;
+  text-align: center;
+  cursor: default;
+  font-size: 20px;
+}
+
+#contenidos {
+  background: url("../imgs/book.png") no-repeat center 10px;
+}
+
+#videos {
+  background: url("../imgs/film.png") no-repeat center 10px;
+}
+
+#contacto {
+  background: url("../imgs/mail.png") no-repeat center 10px;
+}
+
+/* contenedorVideojuego */
+main {
+  text-align: center;
+  background-color: white;
+}
+
+#contenedorVideojuego {
+  display: inline-block;
+  margin: 50px;
+  width: 600px;
+  padding: 20px 50px;
+  background: rgba(200, 200, 200, 0.7);
+  text-align: center;
+
+  -webkit-box-shadow:3px 0px 8px rgba(0, 0, 0, 0.4);
+  -moz-box-shadow:3px 0px 8px rgba(0, 0, 0, 0.4);
+  -o-box-shadow:3px 0px 8px rgba(0, 0, 0, 0.4);
+  box-shadow: 3px 0px 8px rgba(0,0,0,0.4);
+}
+
+canvas {
+  border: 2px solid black;
+  display: block;
+  margin: auto;
+}
+
+/** pausar y reiniciar juego */
+#pauseIcon, #playIcon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-30%, -30%);
+  width: 120px;
+  z-index: 10;
+  display: none;
+}
+
+/** footer */
+
+footer {
+  clear: both;
+  color: white;
+  font-size: 0.7em;
+  text-align: center;
+  border-top: 6px solid black;
+  padding: 15px 0;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  background: linear-gradient(
+    to bottom,
+    #0170B9,
+    #27AADE
+  );
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Curso de HTML5 y CSS3 - Serpiente</title>
+    <link rel="stylesheet" href="css/serpiente.css">
+</head>
+<body>
+    <div id="page">
+	<header>
+        <img src="imgs/logo.png" alt="logo">
+		<h1>Curso de HTML5 y CSS3</h1>
+	</header>
+
+	<nav>
+		<ul>
+			<li id="contenidos"><a href="index.html">Contenidos</a></li>
+			<li id="videos">
+                <a href="videos.html">Vídeos</a>
+
+                <ul>
+                    <li><a href="serpiente.html">Serpiente</a></li>
+                    <li><a href="videos.html">Vídeo 2</a></li>
+                    <li><a href="videos.html">Vídeo 3</a></li>
+                </ul>
+            </li>
+			<li id="contacto"><a href="contacto.html">Contacto</a></li>
+		</ul>
+	</nav>
+    <main>
+        <div id="contenedorVideojuego">
+            <img id="pauseIcon" src="imgs-serpiente/pause.png" alt="pause" />
+            <img id="playIcon" src="imgs-serpiente/play.png" alt="play" />
+            <canvas id="lienzo" width="500" height="300"></canvas>
+        </div>
+    </main>
+    <footer>
+		  <p>Alejandro Amat Reina © 2014. Curso de HTML5 y CSS3.</p>
+		  <p>Impartido para: <a href="http://cefire.edu.gva.es"> CEFIRE - Específico de Formación Profesional</a></p>
+	</footer>
+    <script src="js/serpiente.js"></script>
+    <script src="js/animacion.js"></script>
+    </div>
+</body>
+</html>

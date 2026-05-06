@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Curso de HTML5 y CSS3 - Contacto</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div id="page">
+	<header>
+        <img src="imgs/logo.png" alt="logo">
+		<h1>Curso de HTML5 y CSS3</h1>
+	</header>
+
+	<nav>
+		<ul>
+			<li id="contenidos"><a href="index.html">Contenidos</a></li>
+			<li id="videos">
+                <a href="videos.html">Vídeos</a>
+
+                <ul>
+                    <li><a href="serpiente.html">Serpiente</a></li>
+                    <li><a href="videos.html">Vídeo 2</a></li>
+                    <li><a href="videos.html">Vídeo 3</a></li>
+                </ul>
+            </li>
+			<li id="contacto"><a href="#">Contacto</a></li>
+		</ul>
+	</nav>
+
+	<main id="contenedorFormulario" method="post">
+        <datalist id="listaNombres">
+            <option value="alex">
+            <option value="juan">
+            <option value="ana">
+            <option value="pedro">
+        </datalist>
+        <form id="contactar">
+            <h1>Contáctenos</h1>
+            <div class="elInputEntero">
+                <div class="elInput">
+                    <img src="imgs-curso/icon-nombre.png">
+                    <input type="text" id="nombre" name="nombre" placeholder="Escriba su nombre" list="listaNombres" required>
+                    <span class="icon-state"></span>
+                </div>
+                <p> *</p>
+            </div>
+            <br><br>
+
+            <div class="elInputEntero">
+                <div class="elInput">
+                    <img src="imgs-curso/icon-correo.png">
+                    <input type="text" id="email" name="email" placeholder="Escriba su email" required>
+                    <span class="icon-state"></span>
+                </div>
+                <p> *</p>
+            </div>
+            <br><br>
+
+            <div class="elInputMensaje">
+                <img src="imgs-curso/icon-mensaje.png">
+                <textarea id="textarea" name="textarea" placeholder="Su mensaje..."></textarea>
+            </div>
+            <br><br>
+            
+            <button id="registro-enviar" value="Enviar">Enviar</button>
+            <br><br>
+        </form>
+    </main>
+	<footer>
+		  <p>Alejandro Amat Reina © 2014. Curso de HTML5 y CSS3.</p>
+		  <p>Impartido para: <a href="http://cefire.edu.gva.es"> CEFIRE - Específico de Formación Profesional</a></p>
+	</footer>
+	</div>
+    <script src="js/contacto.js"></script>
+</body>
+</html>

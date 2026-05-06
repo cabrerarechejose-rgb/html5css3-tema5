@@ -1,0 +1,572 @@
+@font-face {
+  font-family: "Acknowledgement";
+  src: url("../fonts/Acknowledgement-webfont.woff") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  margin: 20px;
+  text-align: center;
+  min-height: 100vh;
+  background: linear-gradient(
+    rgb(277,76, 38) 0%,
+    rgba(240,101, 41, 0) 90%
+    );
+}
+
+/* page */
+
+#page {
+  width: 960px;
+  margin-top: 0%;
+  margin-bottom: 0%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#page > nav {
+  position: relative;
+  z-index: 1000;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+#page > nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+#page > nav li {
+  position: relative;
+  display: inline-block;
+}
+
+#page > nav a {
+  display: block;
+  padding: 2px 7px;
+  color: white;
+  text-decoration: none;
+}
+
+#page > nav li ul {
+  display: none;
+  position: absolute;
+
+  top: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+
+  min-width: 180px;
+
+  border-radius: 8px;
+  overflow: hidden;
+
+  z-index: 1000;
+}
+
+#page > nav li:hover ul {
+  display: block;
+}
+
+#page > nav li#videos:hover:after {
+  content: "";
+  position: absolute;
+
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+
+  width: 0;
+  height: 0;
+
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-bottom: 8px solid #E34C26;
+
+  z-index: 1001;
+}
+
+#page > nav li ul li {
+  display: block;
+  margin: 0;
+  padding: 0;
+  line-height: 1;
+
+  background-color: #E34C26;
+}
+
+#page > nav li ul li:nth-child(odd) {
+  background-color: #F06529;
+}
+
+#page > nav li ul li:hover {
+  background-color: #FF7E42;
+}
+
+#page > nav li ul li a {
+  display: block;
+  padding: 12px 16px;
+  color: white;
+}
+
+/* nav */
+
+nav {
+  text-align: center;
+  padding: 20px 0;
+  background: linear-gradient(
+    to bottom,
+    rgb(213,186, 50),
+    rgb(255,218, 62)
+  );
+  font-family: "Acknowledgement", sans-serif;
+}
+
+nav a {
+  color: #FFFFFF;
+  font-family: "Acknowledgement", sans-serif;
+  text-decoration: none;
+  transition: text-shadow 0.5s ease;
+}
+
+nav ul {
+  margin: 0;
+  padding: 0;
+}
+
+nav a:hover {
+  text-shadow: 2px 2px #FF0000;
+}
+
+nav ul li {
+  padding-top: 80px;
+  margin: 0 76px 20px 76px;
+  list-style: none;
+  display: inline-block;
+  text-align: center;
+  cursor: default;
+  font-size: 20px;
+}
+
+#contenidos, main {
+  background-color: rgb(255, 255, 255);
+}
+
+#contenidos {
+  background: url("../imgs/book.png") no-repeat center 10px;
+}
+
+#videos {
+  background: url("../imgs/film.png") no-repeat center 10px;
+}
+
+#contacto {
+  background: url("../imgs/mail.png") no-repeat center 10px;
+}
+
+
+/** animacion */
+@keyframes giroLogo {
+  0% {
+    transform: rotateY(0deg);
+  }
+
+  40% {
+    transform: rotateY(180deg);
+  }
+
+  80% {
+    transform: rotateY(360deg);
+  }
+
+  100% {
+    transform: rotateY(360deg);
+  }
+}
+
+@keyframes mueveChincheta1 {
+  from { 
+    left: -200px;
+    top: -200px;
+  }
+  to   { 
+    left: 199px;
+    top: -200px;
+  }
+}
+
+@keyframes mueveChincheta2 {
+  from { left: 0px; }
+  to   { left: 120px; }
+}
+
+@keyframes mueveChincheta3 {
+  from { left: 0px; }
+  to   { left: 30px; }
+}
+
+@keyframes animArticle1 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(-2deg); }
+}
+
+@keyframes animArticle3 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(2deg); }
+}
+
+.chincheta1 {
+  animation: mueveChincheta1 1s forwards;
+}
+
+.chincheta2 {
+  animation: mueveChincheta2 1s forwards;
+}
+
+.chincheta3 {
+  animation: mueveChincheta3 1s forwards;
+}
+
+.article1 {
+  animation: animArticle1 0.5s forwards;
+}
+
+.article3 {
+  animation: animArticle3 0.5s forwards;
+}
+
+/* Contenidos */
+
+h2 {
+  padding: 10px;
+  font-size: 1.2em;
+}
+
+header {
+  display: flex;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 1.1em;
+  border-bottom: 6px black solid;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  background: linear-gradient(
+    to bottom,
+    #0170B9,
+    #27AADE
+  );
+}
+
+header img {
+  margin-right: 200px;
+  display: inline-block;
+  transform-origin: center;
+  animation: giroLogo 3s ease-in-out infinite;
+  height: 80px;
+  width: auto;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+main {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+}
+
+.phone {
+  border-style: solid;
+  border-width: 90px 26px 95px 26px;
+  border-image-source: url("../imgs-curso/movil.png");
+  border-image-slice: 90 26 95 26 fill;
+  border-image-repeat: round;
+  box-sizing: border-box;
+  padding: 0;
+  display: inline-block;
+  vertical-align: top;
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.chincheta {
+  width: 30px;
+}
+
+.screen-content {
+  width: 200px;
+  padding: 10px;
+  background: white;
+  border-radius: 10px;
+  transition: transform 0.5s;
+}
+
+.phone article {
+  width: 100%;
+  background: white;
+  box-sizing: border-box;
+}
+
+article#javascript img {
+  background: radial-gradient(
+    circle at center,
+    #FFFFFF 0%,
+    #CECECE 200%
+  );
+}
+
+/** Vídeos */
+
+#reproductor {
+	float:left;
+	width: 720px;
+	margin: 20px;
+	padding: 5px;
+	background: #999999;
+	border: 1px solid #666666;
+	-moz-border-radius: 5px;
+	-webkit-border-radius: 5px;
+	-o-border-radius: 5px;
+	border-radius: 5px;
+} 
+
+main nav {
+	float: left;
+	margin: 10px auto;
+	width: 100px;
+}
+
+main nav label {
+	margin: 10px;
+}
+
+input[type="button"] {
+	width: 80px;
+	margin: 10px;
+	display: block;
+
+  background: -webkit-linear-gradient(top,#f06529,#e34c26);
+  background: -moz-linear-gradient(top,#f06529,#e34c26);
+  background: -o-linear-gradient(top,#f06529,#e34c26);
+  background: linear-gradient(to bottom,#f06529,#e34c26);
+
+  border: 1px solid rgb(180, 80, 121);
+
+  -moz-border-radius: 5px;
+  -webkit-border-radius: 5px;
+  -o-border-radius: 5px;  
+  border-radius: 5px;
+
+  padding: .4em;
+  color: white;
+  text-decoration:none;
+}
+
+input[type="button"]:hover {
+  background: -webkit-linear-gradient(top,#ff6529,#f34c26);
+  background: -moz-linear-gradient(top,#ff6529,#f34c26);
+  background: -o-linear-gradient(top,#ff6529,#f34c26);
+  background: linear-gradient(to bottom,#ff6529,#f34c26);
+}
+
+#barra {
+	width: 705px;
+	margin:5px;
+	height: 16px;
+	padding: 2px;
+	border: 1px solid #CCCCCC;
+	background: #EEEEEE;
+} 
+
+#progreso {
+	position: absolute;
+	width: 0px;
+	height: 16px;
+	background: rgba(0,0,150,.2);
+}
+
+/* animacion */
+@keyframes entrar {
+  from { 
+    transform: translateX(-1000px);
+  }
+  to   {
+    transform: translateY(-100px);
+  }
+}
+
+.chincheta1,
+.chincheta2,
+.chincheta3 {
+  animation: entrar 1s forwards;
+}
+
+@keyframes tiltLeft {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(-2deg); }
+}
+
+@keyframes tiltRight {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(2deg); }
+}
+
+.article1 {
+  animation: tiltLeft 0.5s forwards;
+}
+
+.article3 {
+  animation: tiltRight 0.5s forwards;
+}
+
+@keyframes tilt1 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(-2deg); }
+}
+
+@keyframes tilt3 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(2deg); }
+}
+
+.article1 { animation: tilt1 0.5s forwards; }
+.article3 { animation: tilt3 0.5s forwards; }
+
+/** contacto */
+
+#contenedorFormulario {
+  background-image: url(../imgs-curso/fondoForm.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: block;
+}
+
+#contactar {
+  position: relative;
+  background-color: rgba(177, 177, 177, 0.5);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 20px;
+  padding-left: 40px;
+  margin-left: 60px;
+  margin-right: 60px;
+}
+
+#contactar h1 {
+  position: absolute;
+  top: -30px;
+  left: 600px;
+  font-family: "Times New Roman", Times, serif;
+  font-style: italic;
+  letter-spacing: 1.5px;
+  background: rgba(255, 255, 255, 0.8);
+  padding: 5px 10px;
+  font-size: 20px;
+}
+
+#contactar input {
+  all: unset;
+  text-align: justify;
+  align-items: center;
+  margin-left: 10px;
+}
+
+#contactar .elInput {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background-color: rgba(177, 177, 177, 0.5);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  border: 1px solid white;
+  padding-right: 150px;
+  margin: 10px;
+}
+
+#contactar .icon-state {
+  position: absolute;
+  right: 10px;
+  width: 18px;
+  height: 18px;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+#contactar .elInputEntero {
+  display: flex;
+}
+
+#contactar img {
+  margin-left: 10px;
+  align-items: center;
+}
+
+#contactar .elInputMensaje {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 10px;
+
+  background-color: rgba(177, 177, 177, 0.5);
+  border: 1px solid white;
+
+  resize: both;
+  overflow: auto;
+  min-width: 300px;
+  min-height: 120px;
+}
+
+#contactar textarea {
+  flex: 1;
+  width: 100%;
+  height: 100%;
+  resize: none;
+  background: transparent;
+  border: none;
+  outline: none;
+}
+
+#contactar #registro-enviar {
+  all: unset;
+  color: white;
+  padding: 10px;
+  background: linear-gradient(to bottom, #2b2b2b 100%,#1d1d1d 90%);
+  border: 2px solid black;
+  margin: 10px;
+  cursor: pointer;
+}
+
+#contactar textarea {
+  width: 100%;
+  padding: 20px;
+}
+
+/** footer */
+
+footer {
+  clear: both;
+  color: white;
+  font-size: 0.7em;
+  text-align: center;
+  border-top: 6px solid black;
+  padding: 15px 0;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  background: linear-gradient(
+    to bottom,
+    #0170B9,
+    #27AADE
+  );
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}

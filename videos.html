@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Curso de HTML5 y CSS3 - Vídeos</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/reproductor.js"></script>
+</head>
+<body>
+	<div id="page">
+	<header>
+        <img src="imgs/logo.png" alt="logo">
+		<h1>Curso de HTML5 y CSS3</h1>
+	</header>
+
+	<nav>
+		<ul>
+			<li id="contenidos"><a href="index.html">Contenidos</a></li>
+			<li id="videos">
+                <a href="videos.html">Vídeos</a>
+
+                <ul>
+                    <li><a href="serpiente.html">Serpiente</a></li>
+                    <li><a href="videos.html">Vídeo 2</a></li>
+                    <li><a href="videos.html">Vídeo 3</a></li>
+                </ul>
+            </li>
+			<li id="contacto"><a href="contacto.html">Contacto</a></li>
+		</ul>
+	</nav>
+    <main>
+        <div id="reproductor">
+            <video id="medio" width="720" height="400">
+                <source src="media/trailer.mp4">
+                <source src="media/trailer.ogg">
+            </video>
+
+            <div id="barra">
+                <div id="progreso"></div>
+            </div>
+        </div>
+
+        <nav>
+            <input type="button" id="reiniciar" value="reiniciar">
+            <input type="button" id="retrasar" value="&laquo;">
+            <input type="button" id="play" value="&#9658;">
+            <input type="button" id="adelantar" value="&raquo;">
+            <input type="button" id="silenciar" value="silenciar">
+            <label>Volumen</label>
+            <input type="button" id="menosVolumen" value="-">
+            <input type="button" id="masVolumen" value="+">
+        </nav>
+    </main>
+</body>
+</html>
